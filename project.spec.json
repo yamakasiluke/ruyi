@@ -1,0 +1,136 @@
+{
+  "name": "Internal Tool Builder",
+  "description": "A Lovable/Base44-style AI app builder that turns user intent into a structured spec, task plan, generated code, verification runs, repair loops, and developer rescue workflows.",
+  "productType": "ai-app-builder",
+  "targetUsers": [
+    "operators",
+    "founders",
+    "internal tool builders"
+  ],
+  "positioning": {
+    "category": "chat-driven full-stack app builder",
+    "alternatives": [
+      "manual greenfield development",
+      "DIY low-code builders",
+      "single-shot code generation tools"
+    ],
+    "differentiators": [
+      "structured control spec",
+      "task planning before code generation",
+      "real file edits",
+      "verification and repair loops",
+      "editable generated code",
+      "risk-based escalation to vetted developers"
+    ],
+    "idealCustomerProfile": "Teams that want internal tools or CRUD apps generated quickly without giving up real code ownership or production realism."
+  },
+  "jobsToBeDone": [
+    "Help me describe an internal tool in plain language and get a working codebase.",
+    "Help me keep the generated app maintainable, testable, and editable.",
+    "Help me avoid brittle one-shot generation by using planning and repair loops.",
+    "Help me know when AI is not enough and escalate the repo to a real developer with context."
+  ],
+  "entities": [
+    {
+      "name": "Project",
+      "fields": [
+        "name",
+        "description",
+        "status"
+      ]
+    },
+    {
+      "name": "Task",
+      "fields": [
+        "type",
+        "title",
+        "status",
+        "targetFiles"
+      ]
+    },
+    {
+      "name": "VerificationRun",
+      "fields": [
+        "step",
+        "status",
+        "logs"
+      ]
+    },
+    {
+      "name": "ProjectRiskAssessment",
+      "fields": [
+        "riskScore",
+        "riskReasons",
+        "buildStatus",
+        "repairAttempts",
+        "consultRecommendation"
+      ]
+    },
+    {
+      "name": "ConsultRequest",
+      "fields": [
+        "projectIntent",
+        "userGoal",
+        "riskScore",
+        "recommendedOutcome",
+        "status"
+      ]
+    },
+    {
+      "name": "DevRecommendation",
+      "fields": [
+        "severity",
+        "recommendedNextSteps",
+        "estimatedFixScope",
+        "liveDeveloperRecommended"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "name": "dashboard",
+      "goal": "Show project status, execution phases, and recent verification runs."
+    },
+    {
+      "name": "spec",
+      "goal": "Inspect and edit the current structured project spec."
+    },
+    {
+      "name": "plan",
+      "goal": "Review the generated execution plan and task order."
+    },
+    {
+      "name": "runs",
+      "goal": "Inspect verifier and repair loop output."
+    },
+    {
+      "name": "rescue",
+      "goal": "Review production readiness, project risk, and human developer handoff."
+    }
+  ],
+  "roles": [
+    "admin",
+    "builder"
+  ],
+  "theme": {
+    "mode": "dark",
+    "style": "technical",
+    "accent": "cyan"
+  },
+  "integrations": [
+    "supabase",
+    "vercel"
+  ],
+  "generationConstraints": {
+    "templateFirst": true,
+    "minimalDiffs": true,
+    "verifyAfterMajorStep": true,
+    "maxRepairAttempts": 3
+  },
+  "humanRescue": {
+    "enabled": true,
+    "model": "vetted-dev-escalation",
+    "triggerMode": "risk-based",
+    "firstDeliverable": "code rescue + implementation plan"
+  }
+}

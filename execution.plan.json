@@ -1,0 +1,52 @@
+[
+  {
+    "type": "project_setup",
+    "title": "Initialize Next.js, Tailwind, Prisma, and baseline folders",
+    "status": "completed"
+  },
+  {
+    "type": "spec_ingestion",
+    "title": "Load and validate project.spec.json",
+    "status": "pending"
+  },
+  {
+    "type": "schema_generation",
+    "title": "Map entities to a Prisma schema",
+    "status": "pending"
+  },
+  {
+    "type": "app_shell",
+    "title": "Generate dashboard, spec, plan, and runs routes",
+    "status": "pending"
+  },
+  {
+    "type": "component_generation",
+    "title": "Generate reusable cards, tables, status chips, and section headers",
+    "status": "pending"
+  },
+  {
+    "type": "auth_setup",
+    "title": "Connect Supabase auth and protect builder routes",
+    "status": "pending"
+  },
+  {
+    "type": "verification",
+    "title": "Run install, build, lint, and tests",
+    "status": "pending"
+  },
+  {
+    "type": "risk_assessment",
+    "title": "Score production readiness and determine whether human rescue is recommended",
+    "status": "pending"
+  },
+  {
+    "type": "developer_rescue",
+    "title": "Prepare a human handoff package with risk summary, repo state, and next-step plan",
+    "status": "pending"
+  },
+  {
+    "type": "repair_loop",
+    "title": "Parse failures, patch minimally, and retry",
+    "status": "pending"
+  }
+]

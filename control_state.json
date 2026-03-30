@@ -1,0 +1,30 @@
+{
+  "runs": [
+    {
+      "id": "run_build_pass",
+      "type": "build",
+      "status": "passing",
+      "summary": "Latest build completed successfully.",
+      "timestamp": "2026-03-26T08:00:00.000Z"
+    },
+    {
+      "id": "run_preview_live",
+      "type": "preview",
+      "status": "running",
+      "summary": "Managed preview server is available for the editor.",
+      "timestamp": "2026-03-26T08:05:00.000Z"
+    },
+    {
+      "id": "run_rescue_flag",
+      "type": "risk",
+      "status": "warning",
+      "summary": "Production rescue should be reviewed before launch.",
+      "timestamp": "2026-03-26T08:10:00.000Z"
+    }
+  ],
+  "rescue": {
+    "notes": "Rescue workflow reviewed from the control plane.",
+    "lastConsultRequestId": null,
+    "updatedAt": "2026-03-26T03:17:10.243Z"
+  }
+}
